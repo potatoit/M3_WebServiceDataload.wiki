@@ -11,4 +11,6 @@ Populate the columns, and then you can use the Import Data button to read the da
 
 I can't take credit for the compile code - much of it was pieced together from several different stackoverflow posts.
 
+See http://potatoit.kiwi/2015/09/13/webservice-dataload/ for more details on usage.
+
 Enjoy!
